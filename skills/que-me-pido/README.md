@@ -2,7 +2,7 @@
 
 Claude repasa lo que sabe de ti y te dice qué pedir por Reyes o por tu cumpleaños. En cada regalo te explica la pista: qué dijiste tú para que te lo recomiende.
 
-[**Descargar ZIP**](../../descargas/que-me-pido.zip?raw=true) · [Cómo se instala](../../README.md#instalación)
+[**Descargar ZIP**](../../descargas/que-me-pido.zip?raw=true) · [Cómo se instala](../../README.md#instalación) · [**Prompt para ChatGPT o Gemini**](prompt.md)
 
 ## Cómo se usa
 

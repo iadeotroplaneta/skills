@@ -12,8 +12,10 @@ Una skill son unas instrucciones que Claude guarda y usa cuando hacen falta. La 
 
 | Skill | Qué hace | Descargar |
 | --- | --- | --- |
-| [**Qué me pido**](skills/que-me-pido) | Claude repasa lo que sabe de ti y te dice qué pedir por Reyes o tu cumpleaños, con la pista de por qué y la carta para tu familia. | [**ZIP**](descargas/que-me-pido.zip?raw=true) |
+| [**Qué me pido**](skills/que-me-pido) | Claude repasa lo que sabe de ti y te dice qué pedir por Reyes o tu cumpleaños, con la pista de por qué y la carta para tu familia. | [**ZIP**](descargas/que-me-pido.zip?raw=true) · [Prompt para ChatGPT](skills/que-me-pido/prompt.md) |
 | [**Escribe como tú**](skills/escribe-como-tu) | Claude aprende cómo escribes y te crea tu propia skill para escribir bien y sonar a ti. | [**ZIP**](descargas/escribe-como-tu.zip?raw=true) |
+
+**¿Usas ChatGPT, Gemini u otra IA?** Las skills son para Claude, pero «Qué me pido» tiene también un [prompt para copiar y pegar](skills/que-me-pido/prompt.md).
 
 ## Instalación
 
